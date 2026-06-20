@@ -3,7 +3,8 @@
 #include <stdlib.h>
 #include <time.h>
 
-#define THREADS 500000
+// #define THREADS 500000
+#define THREADS 1000000
 
 const char *kernel_source =
 "__kernel void burn(__global float *out)"
@@ -13,7 +14,7 @@ const char *kernel_source =
 "    float x = (float)gid;"
 "    float y = x * 0.1234567f;"
 
-"    for(uint i = 0; i < 500000; i++)"
+"    for(uint i = 0; i < 100000; i++)"
 "    {"
 "        x = sin(x) + cos(y);"
 "        y = sqrt(fabs(x * y) + 1.0f);"
