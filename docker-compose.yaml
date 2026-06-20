@@ -1,0 +1,8 @@
+services:
+  opencl:
+    build: .
+    devices:
+      - /dev/dri:/dev/dri
+    stdin_open: true
+    tty: true
+    command: bash
